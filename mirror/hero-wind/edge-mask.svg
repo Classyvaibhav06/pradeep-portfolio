@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 320" preserveAspectRatio="none">
+  <filter id="feather" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".028" numOctaves="3" seed="7" result="noise"/>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="30" xChannelSelector="R" yChannelSelector="G"/>
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+  <rect x="17" y="16" width="766" height="288" rx="30" fill="white" filter="url(#feather)"/>
+</svg>
